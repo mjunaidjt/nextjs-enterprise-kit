@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 // import nextTs from "eslint-config-next/typescript";
 import antfu from "@antfu/eslint-config";
 import jsxA11y from "eslint-plugin-jsx-a11y";
+import playwright from "eslint-plugin-playwright";
 import tailwind from "eslint-plugin-tailwindcss";
 
 export default antfu(
@@ -51,6 +52,14 @@ export default antfu(
         )}/src/styles/globals.css`,
       },
     },
+  },
+  // --- E2E Testing Rules ---
+  {
+    files: [
+      "**/*.spec.ts",
+      "**/*.e2e.ts",
+    ],
+    ...playwright.configs["flat/recommended"],
   },
   // --- Custom Rule Overrides ---
   {
