@@ -34,6 +34,8 @@
     "allowUnreachableCode": false,
     "useUnknownInCatchVariables": true,
     "noImplicitOverride": true,
+
+    "types": ["vitest/globals"],
     // ======================================================================
     // Interoperability
     // Settings for working with different file types and modules
