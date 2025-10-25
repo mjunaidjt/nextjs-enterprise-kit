@@ -16,6 +16,7 @@
     "test:watch": "vitest --watch",
     "test:unit": "vitest --unit",
     "test:coverage": "vitest --coverage",
+    "test:e2e": "playwright test",
     "commit": "commit"
   },
   "dependencies": {
@@ -31,6 +32,7 @@
   },
   "devDependencies": {
     "@antfu/eslint-config": "^6.0.0",
+    "@chromatic-com/playwright": "^0.12.7",
     "@commitlint/cli": "^20.1.0",
     "@commitlint/config-conventional": "^20.0.0",
     "@commitlint/cz-commitlint": "^20.1.0",
@@ -38,6 +40,7 @@
     "@eslint-react/eslint-plugin": "^2.2.3",
     "@logtape/logtape": "^1.1.2",
     "@next/bundle-analyzer": "^16.0.0",
+    "@playwright/test": "^1.56.1",
     "@tailwindcss/postcss": "^4",
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
@@ -55,6 +58,7 @@
     "eslint-config-next": "16.0.0",
     "eslint-plugin-format": "^1.0.2",
     "eslint-plugin-jsx-a11y": "^6.10.2",
+    "eslint-plugin-playwright": "^2.2.2",
     "eslint-plugin-react-refresh": "^0.4.24",
     "eslint-plugin-tailwindcss": "^4.0.0-beta.0",
     "jsdom": "^27.0.1",
